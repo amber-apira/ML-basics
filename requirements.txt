@@ -1,0 +1,12 @@
+jupyter
+notebook
+jupyterlab
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+plotnine
+tensorflow
+keras
