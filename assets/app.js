@@ -335,7 +335,7 @@
     var html = [];
     html.push('<section class="hero">');
     html.push("<h1>" + COURSE.title + "</h1>");
-    html.push("<p>" + COURSE.tagline + " Work through bite-sized lessons with worked math, real Python, and multiple-choice checks that only reveal the answer after you try.</p>");
+    html.push("<p>" + COURSE.tagline + "</p>");
 
     var resume = firstUnfinishedLesson();
     html.push('<div class="hero-actions">');
