@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Machine Learning Academy</title>
+    <meta
+      name="description"
+      content="An interactive, beginner-friendly course in machine learning — from regression to physics-informed neural networks."
+    />
+    <link rel="stylesheet" href="vendor/katex/katex.min.css" />
+    <link rel="stylesheet" href="vendor/highlight/github.min.css" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">∑</span>
+        <span class="brand-text">ML&nbsp;Academy</span>
+      </a>
+      <div class="topbar-progress" id="topbar-progress" title="Your overall progress">
+        <div class="topbar-progress-track"><div class="topbar-progress-fill" id="topbar-progress-fill"></div></div>
+        <span id="topbar-progress-label">0%</span>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" id="sidebar" aria-label="Course navigation"></aside>
+      <div class="sidebar-scrim" id="sidebar-scrim" hidden></div>
+      <main class="content" id="main" tabindex="-1"></main>
+    </div>
+
+    <script src="vendor/katex/katex.min.js"></script>
+    <script src="vendor/katex/contrib/auto-render.min.js"></script>
+    <script src="vendor/highlight/highlight.min.js"></script>
+
+    <script src="assets/data/00_init.js"></script>
+    <script src="assets/data/01_foundations.js"></script>
+    <script src="assets/data/02_supervised_learning.js"></script>
+    <script src="assets/data/03_model_selection.js"></script>
+    <script src="assets/data/04_tree_based.js"></script>
+    <script src="assets/data/05_unsupervised.js"></script>
+    <script src="assets/data/06_deep_learning.js"></script>
+    <script src="assets/data/07_scientific_ml.js"></script>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>
